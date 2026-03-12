@@ -14,4 +14,4 @@ HOCHOBOARD의 공식 매뉴얼 문서입니다.
 ### 기타
 * 라이선스
 
-이 문서는 HOCHOBOARD v0.0.2(Beta) 기준으로 작성되었습니다.
+이 문서는 HOCHOBOARD v1.0.0(Vanilla) 기준으로 작성되었습니다.
