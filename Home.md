@@ -3,14 +3,14 @@
 커스터드보드의 공식 매뉴얼 문서입니다.
 
 ### 개요
-* [설치 가이드](/설치-가이드)
-* [업데이트 가이드](/업데이트-가이드)
-* [관리자 매뉴얼](/관리자-메뉴얼)
+* [설치 가이드](/drivemania/custardboard-doc/wiki/설치-가이드)
+* [업데이트 가이드](/drivemania/custardboard-doc/wiki/업데이트-가이드)
+* [관리자 매뉴얼](/drivemania/custardboard-doc/wiki/관리자-메뉴얼)
 ### 개발자 가이드
-* [스킨](/스킨)
-* [테마](/테마)
-* [플러그인](/플러그인)
-* [헬퍼](/헬퍼)
+* [스킨](/drivemania/custardboard-doc/wiki/스킨)
+* [테마](/drivemania/custardboard-doc/wiki/테마)
+* [플러그인](/drivemania/custardboard-doc/wiki/플러그인)
+* [헬퍼](/drivemania/custardboard-doc/wiki/헬퍼)
 ### 기타
 * 라이선스
 
