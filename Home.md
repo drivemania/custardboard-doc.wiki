@@ -9,6 +9,8 @@
 ### 개발자 가이드
 * [스킨](/drivemania/custardboard-doc/wiki/스킨)
 * [테마](/drivemania/custardboard-doc/wiki/테마)
+* [위젯](/drivemania/custardboard-doc/wiki/위젯)
+* [전역 변수](/drivemania/custardboard-doc/wiki/전역-변수)
 * [플러그인](/drivemania/custardboard-doc/wiki/플러그인)
 * [헬퍼](/drivemania/custardboard-doc/wiki/헬퍼)
 ### 기타
