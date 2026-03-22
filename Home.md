@@ -16,4 +16,4 @@
 ### 기타
 * [라이선스](/drivemania/custardboard-doc/wiki/라이선스)
 
-이 문서는 커스터드보드 v1.0.0(Vanilla) 기준으로 작성되었습니다.
+이 문서는 커스터드보드 v0.4.0(Cinnamon) 기준으로 작성되었습니다.
